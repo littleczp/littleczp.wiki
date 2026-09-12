@@ -1,11 +1,33 @@
 My website: nonocai.com
 
+```
 Domain: Ali cloud
 DNS: Cloudflare
 Deploy: Vercel
 Frontend: Next.js
 UI: Cloudflare
 Blog: MDX / Markdown
+```
+
+```
+                    Domain
+                       │
+                       ↓
+                 Cloudflare DNS
+                       │
+                       ↓
+                     Vercel
+                       │
+                ┌──────┴──────┐
+                ↓             ↓
+             Next.js        API
+                │             │
+         ┌──────┼──────┐      ↓
+         ↓      ↓      ↓    AI API
+       Blog   Tools  Projects
+         │
+       MDX
+```
 
 
 ```
