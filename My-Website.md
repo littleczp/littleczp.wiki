@@ -5,7 +5,6 @@ Domain: Ali cloud
 DNS: Cloudflare
 Deploy: Vercel
 Frontend: Next.js
-UI: Cloudflare
 Blog: MDX / Markdown
 ```
 
